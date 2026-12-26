@@ -1,0 +1,7 @@
+
+streamlit
+ollama
+chromadb
+pymupdf
+rank-bm25
+pyvis
